@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Lua Cheia e as Estrelas/1.0.0": {
+        "runtime": {
+          "Lua Cheia e as Estrelas.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Lua Cheia e as Estrelas/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

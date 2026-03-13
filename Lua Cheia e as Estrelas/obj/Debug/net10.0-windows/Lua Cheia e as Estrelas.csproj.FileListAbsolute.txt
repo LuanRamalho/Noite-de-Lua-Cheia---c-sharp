@@ -1,0 +1,14 @@
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Lua Cheia e as Estrelas\obj\Debug\net10.0-windows\Lua Cheia e as Estrelas.GeneratedMSBuildEditorConfig.editorconfig
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Lua Cheia e as Estrelas\obj\Debug\net10.0-windows\Lua Cheia e as Estrelas.AssemblyInfoInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Lua Cheia e as Estrelas\obj\Debug\net10.0-windows\Lua Cheia e as Estrelas.AssemblyInfo.cs
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Lua Cheia e as Estrelas\obj\Debug\net10.0-windows\Lua Cheia e as Estrelas.csproj.CoreCompileInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Lua Cheia e as Estrelas\bin\Debug\net10.0-windows\Lua Cheia e as Estrelas.exe
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Lua Cheia e as Estrelas\bin\Debug\net10.0-windows\Lua Cheia e as Estrelas.deps.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Lua Cheia e as Estrelas\bin\Debug\net10.0-windows\Lua Cheia e as Estrelas.runtimeconfig.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Lua Cheia e as Estrelas\bin\Debug\net10.0-windows\Lua Cheia e as Estrelas.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Lua Cheia e as Estrelas\bin\Debug\net10.0-windows\Lua Cheia e as Estrelas.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Lua Cheia e as Estrelas\obj\Debug\net10.0-windows\Lua Cheia e as Estrelas.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Lua Cheia e as Estrelas\obj\Debug\net10.0-windows\refint\Lua Cheia e as Estrelas.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Lua Cheia e as Estrelas\obj\Debug\net10.0-windows\Lua Cheia e as Estrelas.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Lua Cheia e as Estrelas\obj\Debug\net10.0-windows\Lua Cheia e as Estrelas.genruntimeconfig.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Lua Cheia e as Estrelas\obj\Debug\net10.0-windows\ref\Lua Cheia e as Estrelas.dll
